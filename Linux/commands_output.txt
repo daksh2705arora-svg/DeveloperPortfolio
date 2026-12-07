@@ -1,0 +1,36 @@
+===== COMMAND 1: ls -la =====
+
+total 4
+drwxrwxrwx 1 daksh daksh 4096 Dec 7 06:12 .
+drwxrwxrwx 1 daksh daksh 4096 Dec 7 05:59 ..
+-rwxrwxrwx 1 daksh daksh 2010 Dec 7 06:20 commands_output.txt
+-rwxrwxrwx 1 daksh daksh 1794 Dec 7 06:20 system_profile.md
+
+===== COMMAND 2: ps aux | head -10 =====
+
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.2  0.1  24748 15740 ?        Ss   06:04   0:02 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  06:04   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   06:04   0:00 init-watcher
+root           7  0.0  0.0   3852  2448 hvc0     Sl+  06:04   0:00 plan9
+root          63  0.0  0.2  50396 17060 ?        S<s  06:04   0:00 systemd-journald
+systemd+      99  0.0  0.1  22416 14528 ?        Ss   06:04   0:00 systemd-resolved
+root         112  0.1  0.1  34824 12068 ?        Ss   06:04   0:01 systemd-udevd
+root         136  0.0  0.0   2888  1948 ?        Ss   06:04   0:00 chronyd-starter
+root         137  0.0  0.0   4472  3132 ?        Ss   06:04   0:00 cron
+
+===== COMMAND 3: df -h =====
+
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         476G  137G  340G  29% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.3G  955G   1% /
+C:\             476G  137G  340G  29% /mnt/c
+
+===== COMMAND 4: free -h =====
+
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       529Mi       7.0Gi       4.1Mi       267Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
